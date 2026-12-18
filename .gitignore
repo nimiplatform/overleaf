@@ -1,6 +1,13 @@
-# docker image build
-.dockerignore
-
-# user defined files
-.env
-docker-compose.override.yml
+node_modules/
+.vite/
+dist/
+dist-web/
+dist-electron/
+dist-electron-package/
+dist-mobile/
+*.nimiapp
+.nimi/local/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
