@@ -28,4 +28,4 @@ Write, typeset, and proof academic papers, preprints, Beamer presentations, and 
 
 - This local-first web adaptation performs fast client-side LaTeX parsing, math typesetting, BibTeX resolution, and browser Print-to-PDF rendering rather than executing full server-side TeXLive/XeLaTeX/TikZ compilers or custom shell-escape macros.
 - AI-generated LaTeX sections, proofs, equations, and BibTeX citations are created by your configured Nimi model—verify mathematical derivations, theorem statements, and bibliographic metadata before submission or publication.
-- Adapted under the GNU Affero General Public License v3.0 (AGPL-3.0) from [Overleaf](https://www.overleaf.com) ([overleaf/overleaf](https://github.com/overleaf/overleaf)). Report Nimi adaptation issues at [nimiplatform/overleaf](https://github.com/nimiplatform/overleaf/issues).
+- Adapted under the GNU Affero General Public License v3.0 (AGPL-3.0) from [Overleaf](https://www.overleaf.com) ([overleaf/overleaf](https://github.com/overleaf/overleaf)). Report Nimi adaptation issues on the [Nimi issue tracker](https://github.com/nimiplatform/nimi/issues).

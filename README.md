@@ -1,3 +1,9 @@
+> **Independent Nimi adaptation** of [overleaf/overleaf](https://github.com/overleaf/overleaf)
+>
+> Nimi maintains this unofficial fork. No upstream endorsement is implied. [Report issues with this version to Nimi](https://github.com/nimiplatform/nimi/issues).
+>
+> Upstream maintainers are welcome to take over the integration. We honor requests to remove it even when the license allows continued use. [Adaptation policy](https://github.com/nimiplatform/nimi/blob/main/OPEN_SOURCE_ADAPTATIONS.md) · [ecosystem@nimi.ai](mailto:ecosystem@nimi.ai)
+
 # Overleaf (Nimi Local-First Edition)
 
 Local-first academic LaTeX IDE adapted from AGPL-3.0 [Overleaf](https://www.overleaf.com) (upstream [overleaf/overleaf](https://github.com/overleaf/overleaf), baseline commit `e039ad2`) for Nimi v2 (`managed-web` + `web`).
